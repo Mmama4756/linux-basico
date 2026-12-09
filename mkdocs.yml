@@ -1,0 +1,24 @@
+site_name: Linux básico
+site_description: Guia sencilla de comandos basicos de Linux para el proyecto intermodular
+site_author: Alumno ASIR
+theme:
+  name: 'material'
+  language: es
+  palette:
+    primary: teal
+    accent: amber
+  features:
+    - navigation.sections
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+nav:
+  - Inicio: index.md
+  - Comandos:
+    - Navegación: comandos/navegacion.md
+    - Archivos y carpetas: comandos/archivos.md
+  - Permisos: permisos.md
+  - Conclusiones: conclusiones.md
